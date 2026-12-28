@@ -1,4 +1,4 @@
-const CSV_URL = "https://google.com";
+const CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vTQ2TfIn0n0pcofOiw1eDjfDcWyEFDTlllpTtAKgG9_Go4ZL4LBUjUoGG_oAdEfmZKBws1_8Hlg8irS/pubhtml";
 
 let allLessons = [];
 let currentClass = "8";
