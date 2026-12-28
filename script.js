@@ -1,6 +1,5 @@
-// ВСТАВЬТЕ СЮДА ССЫЛКУ ИЗ GOOGLE ТАБЛИЦ (Опубликовать в интернете -> CSV)
-https://docs.google.com/spreadsheets/d/e/2PACX-1vTQ2TfIn0n0pcofOiw1eDjfDcWyEFDTlllpTtAKgG9_Go4ZL4LBUjUoGG_oAdEfmZKBws1_8Hlg8irS/pubhtml
-const CSV_URL = "ВАША_ССЫЛКА_НА_CSV_ИЗ_GOOGLE_ТАБЛИЦ";
+
+const CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vTQ2TfIn0n0pcofOiw1eDjfDcWyEFDTlllpTtAKgG9_Go4ZL4LBUjUoGG_oAdEfmZKBws1_8Hlg8irS/pubhtml";
 
 let allLessons = [];
 let currentClass = "8";
