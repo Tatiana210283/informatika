@@ -1,10 +1,8 @@
-
-const CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vTQ2TfIn0n0pcofOiw1eDjfDcWyEFDTlllpTtAKgG9_Go4ZL4LBUjUoGG_oAdEfmZKBws1_8Hlg8irS/pubhtml";
+const CSV_URL = "https://google.com";
 
 let allLessons = [];
 let currentClass = "8";
 
-// Парсер CSV с поддержкой переносов строк и кавычек
 function parseCSV(text) {
     const rows = [];
     let row = [], cell = "", inQuotes = false;
@@ -35,7 +33,6 @@ async function init() {
         const data = await response.text();
         const rows = parseCSV(data);
 
-        // Пропускаем строку заголовков (индекс 0)
         allLessons = rows.slice(1).map(r => ({
             grade: r[0] || "",
             lessonNum: r[1] || "",
